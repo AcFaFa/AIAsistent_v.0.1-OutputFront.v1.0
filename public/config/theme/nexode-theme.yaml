@@ -1,0 +1,161 @@
+theme:
+  colors:
+    primary: "#4FC3F7"        # biru muda utama (tombol & aksen)
+    secondary: "#E3F2FD"      # biru sangat muda (card / border ringan)
+    bg: "#FFFFFF"             # background utama putih
+    text: "#1A1A1A"           # teks utama gelap
+
+    navbar_bg: "#E3F2FD"      # navbar biru muda sangat soft
+    navbar_text: "#0277BD"    # teks navbar biru lebih gelap
+
+    footer_bg: "#E3F2FD"      # footer biru muda
+    footer_text: "#0277BD"    # teks footer biru
+
+    button_bg: "#4FC3F7"      # tombol biru muda
+    button_text: "#FFFFFF"    # teks tombol putih
+
+    card_bg: "#F8FBFF"        # card putih kebiruan
+    card_text: "#1A1A1A"      # teks card gelap
+
+    table_header_bg: "#BBDEFB" # header tabel biru muda
+    table_row_bg: "#FFFFFF"    # row putih
+    table_row_text: "#1A1A1A"  # teks tabel gelap
+
+    input_bg: "#FFFFFF"        # input putih
+    input_text: "#1A1A1A"      # teks input gelap
+
+    link_text: "#0288D1"       # link biru cerah
+
+    section_bg_alt: "#F1F8FF"  # background section alternatif
+  
+  breakpoints:
+    mobile: 480
+    tablet: 768
+    desktop: 1280
+    screen: 1280
+  
+  page:
+    max_width: "1280px"
+    padding: "32px"
+    spacing: "24px"
+
+  font:
+    base: "Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif"
+    heading: "Poppins, system-ui, sans-serif"
+    navbar: "Poppins, sans-serif"
+    footer: "Inter, sans-serif"
+    button: "Inter, sans-serif"
+    card: "Inter, sans-serif"
+    page_title: "Poppins, sans-serif"
+
+  navbar:
+    mobile:
+      min_width: 240
+      show_hamburger: true
+      menu_mode: "dropdown"
+      logo_font_size: 16
+      link_font_size: 12
+      padding_y: 10
+    tablet:
+      min_width: 480
+      show_hamburger: false
+      menu_mode: "inline"
+      logo_font_size: 18
+      link_font_size: 14
+      padding_y: 16
+    desktop:
+      min_width: 768
+      show_hamburger: false
+      menu_mode: "full"
+      logo_font_size: 22
+      link_font_size: 16
+      padding_y: 18
+    screen:
+      min_width: 1280
+      show_hamburger: false
+      menu_mode: "full"
+      logo_font_size: 24
+      link_font_size: 18
+      padding_y: 20
+
+  footer:
+    mobile:
+      padding_y: 16
+      padding_x: 20
+      brand_font_size: 16
+      link_font_size: 12
+      show_menu: false
+      gap: 12
+    tablet:
+      padding_y: 20
+      padding_x: 32
+      brand_font_size: 18
+      link_font_size: 14
+      show_menu: true
+      gap: 16
+    desktop:
+      padding_y: 24
+      padding_x: 40
+      brand_font_size: 20
+      link_font_size: 15
+      show_menu: true
+      gap: 20
+    screen:
+      padding_y: 28
+      padding_x: 48
+      brand_font_size: 22
+      link_font_size: 16
+      show_menu: true
+      gap: 24
+
+  feature:
+    hero:
+      mobile:
+        image_height: 180
+        title_size: 18
+        desc_size: 14
+        padding: 12
+        gap: 16
+        border_radius: 12
+        show_description: true
+      tablet:
+        image_height: 260
+        title_size: 22
+        desc_size: 16
+        padding: 16
+        gap: 20
+        border_radius: 14
+        show_description: true
+      desktop:
+        image_height: 340
+        title_size: 26
+        desc_size: 18
+        padding: 20
+        gap: 24
+        border_radius: 16
+        show_description: true
+      screen:
+        image_height: 420
+        title_size: 32
+        desc_size: 20
+        padding: 24
+        gap: 32
+        border_radius: 20
+        show_description: true
+
+  component:
+    button:
+      padding: "10px 20px"
+      border_radius: "8px"
+      font_weight: "700"
+    card:
+      padding: "20px"
+      border_radius: "16px"
+      shadow: "xl"
+    input:
+      padding: "10px 14px"
+      border_radius: "8px"
+      border: "1px solid #FFD700"
+    table:
+      border_color: "#FFD700"
+      header_font_weight: "700"

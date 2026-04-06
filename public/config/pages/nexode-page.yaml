@@ -1,0 +1,87 @@
+page:
+  
+  resource: nexode
+  title: Nexode my Website
+  
+  navLinks:
+    - type: home
+      label: "Home"
+      path: "/"
+    - type: about
+      label: "About"
+      path: "/about"
+    - type: contact
+      label: "Contact"
+      path: "/contact"
+    - type: service
+      label: "Service"
+      path: "/service"
+    - type: allComponents
+      path: "/allComponents"
+
+  pages:
+
+    home:
+      sections:
+        - component: HeroSection
+          resource: home_hero
+
+        - component: ListSection
+          resource: global_service
+
+        - component: ListSection
+          resource: global_choose_us
+
+        - component: ListSection
+          resource: global_portfolio
+
+        - component: ListSection
+          resource: global_testimonials
+
+        - component: CTASection
+          resource: global_cta
+
+    about:
+      sections:
+        - component: HeaderSection   # 🔥 ganti dari HeroSection
+          resource: about_header
+
+        - component: ListSection
+          resource: global_company_story
+
+        - component: ListSection
+          resource: global_core_values
+
+        - component: ListSection
+          resource: global_visi_misi
+
+        - component: CTASection
+          resource: global_cta
+
+    service:
+      sections:
+        - component: HeroSection
+          resource: service_hero
+
+        - component: ListSection
+          resource: global_service
+
+        - component: ListSection
+          resource: global_choose_us
+
+        - component: CTASection
+          resource: global_cta
+
+    contact:
+      sections:
+        - component: HeroSection
+          resource: contact_hero
+
+        - component: ContactForm
+          resource: contact_form
+
+        - component: MapSection
+          resource: contact_map
+
+        - component: CTASection
+          resource: global_cta

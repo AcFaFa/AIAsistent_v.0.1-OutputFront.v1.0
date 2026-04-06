@@ -1,0 +1,320 @@
+#==================================================
+# ============== Global Resources =================
+#==================================================
+
+global_cta:
+  layout: minimal  # center | split | cards | minimal | list
+  title: "Start Your Digital Transformation"
+  description: "Work with Nexode to design, build, and scale intelligent digital solutions."
+  items:
+    - title: "Start a Project"
+      link: "/contact"
+      description: "Tell us about your idea and project requirements."
+      icon: "🚀"
+      value: "Project Inquiry"
+    - title: "Schedule Consultation"
+      link: "/consultation"
+      description: "Discuss your business challenges with our engineering team."
+      icon: "📅"
+      value: "Free Consultation"
+    - title: "Contact Nexode"
+      link: "/contact"
+      description: "Reach out to us for partnership or collaboration."
+      icon: "📧"
+      value: "hello@nexode.dev"
+
+global_service:
+  layout: cards   # cards   | compact | timeline | media | minimal | agenda | organisasi
+  title: "Our Services"
+  showDate: false 
+  maxItems: 3
+  items:
+    - title: "Custom Web Application Development"
+      subtitle: "End-to-End Product Engineering"
+      image: "/images/services/web.jpg"
+      content: "We build modern, scalable web applications tailored to your business needs."
+      description: "From system architecture and database design to frontend integration, we deliver secure, high-performance solutions using modern technologies."
+      date: "2020 - Sekarang"
+    - title: "Backend & API Development"
+      subtitle: "Secure & Scalable Systems"
+      image: "/images/services/backend.jpg"
+      content: "Robust backend systems and RESTful API development for reliable digital products."
+      description: "We design clean, maintainable architectures with secure authentication, optimized database structures, and seamless third-party integrations."
+      date: "2020 - Sekarang"
+    - title: "IT Consulting & Digital Strategy"
+      subtitle: "Future-Ready Solutions"
+      image: "/images/services/digital.jpg"
+      content: "Strategic technology consulting to help businesses scale efficiently."
+      description: "We assist in system planning, architecture design, and long-term digital transformation strategies to ensure sustainable growth."
+      date: "2020 - Sekarang"
+  
+
+global_choose_us:
+  layout: timeline   # cards   | compact | timeline | media | minimal | agenda | organisasi
+  title: "Why Choose Nexode"
+  showDate: false 
+  maxItems: 4
+  items:
+    - title: "Engineering-First Mindset"
+      subtitle: "Built by System Thinkers"
+      image: "/images/services/engineering.jpg"
+      content: "We approach every project with structured system architecture and long-term scalability in mind."
+      description: "Instead of quick patches, we design clean backend structures, optimized databases, and maintainable codebases that support sustainable growth."
+      date: "Structured Foundation"
+    - title: "AI-Ready Architecture"
+      subtitle: "Future-Proof Digital Systems"
+      image: "/images/services/ai.jpg"
+      content: "Our solutions are designed to integrate automation and AI capabilities when your business is ready to scale."
+      description: "From intelligent workflows to data-driven optimization, we prepare your system for the next evolution of digital transformation."
+      date: "Intelligent Evolution"
+    - title: "Transparent & Agile Execution"
+      subtitle: "Clarity in Every Step"
+      image: "/images/services/agile.jpg"
+      content: "We work in structured development cycles with clear milestones and measurable progress."
+      description: "Clients stay informed throughout the project lifecycle, ensuring alignment, accountability, and predictable delivery timelines."
+      date: "Reliable Delivery"
+    - title: "Long-Term Technology Partnership"
+      subtitle: "Beyond Project Completion"
+      image: "/images/services/partnership.jpg"
+      content: "We build relationships, not just software."
+      description: "After launch, we support system monitoring, scaling strategies, and continuous improvements to ensure your digital assets keep evolving."
+      date: "Sustainable Growth"
+
+global_portfolio:
+  layout: media   # cards   | compact | timeline | media | minimal | agenda | organisasi
+  title: "Our Portfolio"
+  showDate: false 
+  maxItems: 3
+  items:
+    - title: "Corporate Consultant Website"
+      subtitle: "Professional Company Profile Platform"
+      image: "/images/portfolio/nexode.png"
+      content: "Developed a modern corporate website for a business consulting firm to strengthen online presence and credibility."
+      description: "Designed a clean, responsive interface with service pages, case studies, and contact integration. Optimized for performance, SEO, and professional branding to attract enterprise clients."
+      date: "2026"
+    - title: "School Information System Website"
+      subtitle: "Digital School Platform"
+      image: "/images/portfolio/nexode1.png"
+      content: "Built a dynamic website for an educational institution to centralize announcements, academic information, and school profiles."
+      description: "Implemented structured content management, event updates, gallery system, and responsive design for students and parents. Focused on accessibility and ease of administration."
+      date: "2026"
+    - title: "Cafe & Restaurant Website"
+      subtitle: "Branding & Online Presence"
+      image: "/images/portfolio/nexode2.png"
+      content: "Created an engaging website for a local cafe to showcase menu, ambiance, and promotions."
+      description: "Integrated digital menu, reservation contact, location map, and social media links. Designed to enhance brand identity and improve customer engagement."
+      date: "2026"
+
+global_testimonials:
+  layout: compact   # cards   | compact | timeline | media | minimal | agenda | organisasi
+  title: "What Our Clients Say"
+  showDate: false 
+  maxItems: 3
+  items:
+    - title: "Business Consultant Firm"
+      subtitle: "Managing Director"
+      image: "/images/testimonials/dani.jpg"
+      content: "Nexode transformed our online presence with a professional and modern website. The team demonstrated strong technical understanding and delivered exactly what we needed."
+      description: "Their structured approach and attention to detail made the entire development process smooth and transparent."
+      date: "2026"
+    - title: "Educational Institution"
+      subtitle: "School Administrator"
+      image: "/images/testimonials/sella.jpg"
+      content: "The school information system built by Nexode significantly improved how we manage announcements and academic information."
+      description: "We appreciate their clarity in communication and their ability to deliver a user-friendly platform for students and parents."
+      date: "2026"
+    - title: "Cafe & Restaurant Owner"
+      subtitle: "Founder"
+      image: "/images/testimonials/puja.jpg"
+      content: "Our new website helped us present our brand more professionally and attract more customers online."
+      description: "Nexode handled everything from design to deployment efficiently and exceeded our expectations."
+      date: "2026"
+
+global_company_story:
+  layout: timeline    # cards | compact | timeline | media | minimal | agenda | organisasi
+  title: "The Nexode Journey"
+  showDate: false
+  maxItems: 6
+  items:
+    - title: "Where It Started"
+      subtitle: "A Frustration With Poorly Built Software"
+      image: "/images/about/story-start.jpg"
+      content: "Nexode began with a simple frustration: too many digital systems were built quickly but without proper structure."
+      description: "Many businesses were investing in software that became difficult to maintain, slow to scale, and expensive to fix. We believed software should be engineered properly from the beginning."
+    - title: "Engineering First Mindset"
+      subtitle: "Building Systems the Right Way"
+      image: "/images/about/story-engineering.jpg"
+      content: "From the start, Nexode focused on engineering discipline rather than quick solutions."
+      description: "Every system we design follows clear architecture, clean backend structures, and scalable database models. This ensures the software remains stable as businesses grow."
+    - title: "Working With Real Businesses"
+      subtitle: "Turning Problems Into Systems"
+      image: "/images/about/story-business.jpg"
+      content: "As we collaborated with different businesses, we realized most challenges were operational inefficiencies."
+      description: "Manual workflows, disconnected tools, and outdated systems slowed down productivity. Nexode began helping companies transform these problems into structured digital platforms."
+    - title: "Expanding Into Digital Platforms"
+      subtitle: "From Websites to Business Systems"
+      image: "/images/about/story-platform.jpg"
+      content: "Our work evolved from building websites into developing full digital platforms."
+      description: "From corporate platforms and educational systems to business management tools, Nexode focuses on creating reliable digital infrastructure that businesses can depend on."
+    - title: "The Birth of AI Core"
+      subtitle: "Rethinking How Software Is Built"
+      image: "/images/about/story-aicore.jpg"
+      content: "While building multiple systems, we discovered a recurring pattern in how modern applications are structured."
+      description: "This insight led to the creation of AI Core — an internal framework designed to accelerate development while maintaining clean architecture and high scalability."
+    - title: "Building the Future"
+      subtitle: "Engineering Intelligent Systems"
+      image: "/images/about/story-future.jpg"
+      content: "Today, Nexode is evolving into an intelligent technology studio focused on building AI-ready digital systems."
+      description: "Our mission is to help businesses move faster, operate smarter, and scale confidently through well-engineered technology and intelligent automation."
+
+global_visi_misi:
+  layout: organisasi   # cards | compact | timeline | media | minimal | agenda | organisasi
+  align: center
+  title: "Vision & Mission"
+  visi:
+    title: "Our Vision"
+    text: >
+      To become a leading educational institution that nurtures intelligent,
+      ethical, and innovative generations who are ready to face global
+      challenges. We aspire to create a learning environment that empowers
+      students to develop strong character, critical thinking, creativity,
+      and leadership so they can contribute positively to society and the future.
+  misi:
+    title: "Our Mission"
+    items:
+      - "Provide high-quality education that combines academic excellence with character development."
+      - "Create a safe, inclusive, and inspiring learning environment where every student can grow and thrive."
+      - "Encourage critical thinking, creativity, and innovation through modern learning methods."
+      - "Develop students’ leadership, teamwork, and communication skills to prepare them for real-world challenges."
+      - "Integrate technology and digital literacy into the learning process to prepare students for the future."
+      - "Build strong collaboration between teachers, parents, and the community to support student success."
+      - "Promote moral values, integrity, discipline, and social responsibility in every aspect of education."
+      - "Continuously improve the professionalism and competency of educators and staff."
+
+global_core_values:
+  layout: cards   # cards | compact | timeline | media | minimal | agenda | organisasi
+  title: "Our Core Values"
+  showDate: false
+  maxItems: 6
+  items:
+    - title: "AI-Powered Development"
+      subtitle: "Smarter Software Engineering"
+      image: "/images/values/values1.jpg"
+      content: "We leverage AI-assisted development through our internal AI Core platform to accelerate project delivery."
+      description: "By combining human engineering expertise with intelligent automation, we reduce development time while maintaining clean and maintainable architecture."
+      date: "2026 - Sekarang"
+    - title: "Engineering-First Mindset"
+      subtitle: "Clean Architecture Matters"
+      image: "/images/values/values2.jpg"
+      content: "We believe great software starts with strong engineering principles."
+      description: "Our systems are built with clear architecture, modular structure, and maintainable code to ensure long-term reliability."
+      date: "2026 - Sekarang"
+    - title: "Scalable System Design"
+      subtitle: "Built For Growth"
+      image: "/images/values/values3.jpg"
+      content: "Every product we build is designed to grow with your business."
+      description: "We prioritize scalable backend architecture, optimized databases, and flexible APIs to support future expansion."
+      date: "2026 - Sekarang"
+    - title: "Rapid Product Delivery"
+      subtitle: "Speed Without Chaos"
+      image: "/images/values/values4.jpg"
+      content: "Using structured workflows and AI-assisted tools, we deliver high-quality products faster."
+      description: "Our development system minimizes repetitive work, allowing us to focus on building features that matter."
+      date: "2026 - Sekarang"
+    - title: "Client-Centered Collaboration"
+      subtitle: "Your Partner In Technology"
+      image: "/images/values/values5.jpg"
+      content: "We work closely with our clients to understand their real business challenges."
+      description: "Our goal is not just to build software, but to create solutions that truly support business growth."
+      date: "2026 - Sekarang"
+    - title: "Continuous Innovation"
+      subtitle: "Always Improving"
+      image: "/images/values/values6.jpg"
+      content: "Technology evolves rapidly, and so do we."
+      description: "Through research, experimentation, and AI integration, we continuously improve how we design and deliver digital systems."
+      date: "2026 - Sekarang"
+
+#===========================================
+# ============== Home Page =================
+#===========================================
+
+home_hero:
+  layout: split   # single | slider | video | split | centered | minimal | auto
+  # interval: 4000
+  height: 70vh
+  overlay: true
+  align: center  # left | center | right
+  cta:
+    label: "Free Consultation"
+    link: "/contact"
+  items:
+    - title: "Build Fast. Scale Smart."
+      description: "Fast, Stable, and Scalable Web and Digital System Solutions for Modern Businesses."
+      image: "/images/hero.png"
+      #video: "/video/hero.mp4"
+      #poster: "/img/poster.jpg"
+
+#===========================================
+# ============== About Page ================
+#===========================================
+
+about_header:
+  title: "Engineering Intelligent Digital Solutions"
+  subtitle: "Nexode is a technology consulting studio focused on building scalable systems, modern web applications, and AI-ready platforms for growing businesses."
+  layout: centered    # ⚪ centered | overlay | minimal | banner
+  align: center       # ⚪ left | center | right
+  padding: "4rem 0"
+  background: "/images/background/about.jpg"
+
+
+#===========================================
+# ============== Contact Page ==============
+#===========================================
+
+contact_hero:
+  layout: centered   # single | slider | video | split | centered | minimal | auto
+  # interval: 4000
+  height: 20vh
+  overlay: true
+  align: center  # left | center | right
+  # cta:
+  #   label: "Free Consultation"
+  #   link: "/contact"
+  items:
+    - title: "Build Fast. Scale Smart."
+      description: "Fast, Stable, and Scalable Web and Digital System Solutions for Modern Businesses."
+      image: "/images/hero2.jpg"
+      #video: "/video/hero.mp4"
+      #poster: "/img/poster.jpg"
+
+contact_form:
+  title: "Contact Us"
+  description: "Please send a message"
+  layout: center        # center | split | card | minimal
+  submitLabel: "Send Message"
+
+contact_map:
+  title: Our Location
+  layout: boxed   # full | boxed | split
+  height: 400
+  mapUrl: https://www.google.com/maps?q=Mori+Tower+Jakarta&output=embed
+
+#===========================================
+# ============== Service Page ==============
+#===========================================
+
+service_hero:
+  layout: single   # single | slider | video | split | centered | minimal | auto
+  # interval: 4000
+  height: 30vh
+  overlay: true
+  align: center  # left | center | right
+  # cta:
+  #   label: "Mulai Sekarang"
+  #   link: "/register"
+  items:
+    - title: "Scale Your Business"
+      description: "Enterprise Ready"
+      image: "/images/hero.png"
+      #video: "/video/hero.mp4"
+      #poster: "/img/poster.jpg"
